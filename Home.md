@@ -4,7 +4,7 @@ Wave is an ambitious new programming language project aiming to revolutionize sy
 
 ## Project Status
 
-Wave is currently in its initial planning and design phase. We started this project in 10.10.2023, and we're excited to begin this journey.
+Wave is currently in its initial planning and design phase. We started this project in 06.16.2024, and we're excited to begin this journey.
 
 ## About Wave
 
