@@ -48,8 +48,7 @@ Visit our [Roadmap](Roadmap) page for more details.
 ## Community
 
 Join our growing community:
-- [GitHub Discussions](link-to-discussions)
-- [Discord Server](link-to-discord)
+- [Discord Server](https://discord.gg/nmGujxdt8v)
 
 ## Stay Updated
 
