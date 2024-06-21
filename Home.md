@@ -1,36 +1,60 @@
 # Welcome to the Wave Programming Language Wiki
-Wave is a revolutionary programming language designed to enable full-stack system development, from operating systems to applications, using a single language.
-Quick Links
 
-[Getting Started](https://github.com/LunaStev/Wave/wiki/Getting-Started)
-[Language Specification](https://github.com/LunaStev/Wave/wiki/Language-Specification)
-[Compiler Documentation](https://github.com/LunaStev/Wave/wiki/Compiler-Documentation)
-[Standard Library](https://github.com/LunaStev/Wave/wiki/Standard-Library)
-[Tutorials](https://github.com/LunaStev/Wave/wiki/Tutorials)
-[Contributing Guidelines](https://github.com/LunaStev/Wave/wiki/Contributing)
+Wave is an ambitious new programming language project aiming to revolutionize system-level programming. Our goal is to create a language that can be used for everything from operating systems to applications.
 
-About Wave
-Wave aims to provide a high-level, safe, and efficient language for system programming. Our goal is to lower the barriers in system development while maintaining full hardware access capabilities.
-Project Status
-We are currently in Year X of our 4-year development plan. Our current focus is on [current milestone].
-How to Contribute
-We welcome contributions from the community. Please see our [Contributing Guidelines](https://github.com/LunaStev/Wave/wiki/Contributing) for more information on how to get involved.
-Roadmap
-Our development roadmap is as follows:
+## Project Status
 
-Wave v1: Interpreter (Rust/LLVM-based)
-Wave v2: Compiler (written in Wave v1)
-Wave v3: Hardware-accessible compiler
-Ecosystem development: OS, system software, tools
+Wave is currently in its initial planning and design phase. We started this project in [current month and year], and we're excited to begin this journey.
 
-For more details, visit our [Roadmap](https://github.com/LunaStev/Wave/wiki/Roadmap) page.
-Community
+## About Wave
 
-[Mailing List](https://github.com/LunaStev/Wave/wiki/link-to-mailing-list)
-[Chat Channel](https://github.com/LunaStev/Wave/wiki/link-to-chat)
-[Forum](https://github.com/LunaStev/Wave/wiki/link-to-forum)
+Wave aims to:
+- Provide full hardware access capabilities
+- Offer a safer and more productive alternative to traditional system programming languages
+- Enable development of operating systems, system software, and applications in pure Wave
 
-License
-Wave is open-source software licensed under the [license name]. See the [LICENSE](https://github.com/LunaStev/Wave/wiki/LICENSE) file for more details.
+## Current Focus
 
-For more information about specific aspects of Wave, please navigate through the wiki pages linked above. If you have any questions not addressed here, feel free to open an issue or join our community channels.
+We are currently working on:
+- Defining the core language features
+- Planning the compiler architecture
+- Building our community
+
+## How to Contribute
+
+We're in the early stages and welcome all forms of contribution:
+- Join discussions about language design
+- Help with initial planning and documentation
+- Spread the word about Wave
+
+See our [Contributing](Contributing) page for more details.
+
+## Roadmap
+
+Our initial roadmap (subject to change):
+
+1. Design core language features
+2. Develop a proof-of-concept interpreter
+3. Begin work on the first compiler version
+
+Visit our [Roadmap](Roadmap) page for more details.
+
+## Resources
+
+- [Project Proposal](Project-Proposal)
+- [Language Design Discussion](Language-Design)
+- [FAQ](FAQ)
+
+## Community
+
+Join our growing community:
+- [GitHub Discussions](link-to-discussions)
+- [Discord Server](link-to-discord)
+
+## Stay Updated
+
+Star and watch our repository to stay updated on our progress.
+
+---
+
+We're at the beginning of an exciting journey. Help us shape the future of system programming with Wave!
