@@ -48,7 +48,7 @@ Visit our [Roadmap](Roadmap) page for more details.
 ## Community
 
 Join our growing community:
-- [Discord Server](https://discord.gg/nmGujxdt8v)
+- [Discord Server](https://discord.gg/Kuk2qXFjc5)
 
 ## Stay Updated
 
