@@ -16,18 +16,6 @@ However, once Wave is developed to a level where bootstrapping is possible, we p
 
 * **[Wave](https://www.wave-lang.dev/)**
 * **[Rust](https://www.rust-lang.org/)**
-* C/C++
-* Go
-* Kotlin
-* Carbon
-* Haskell
-* Lisp
-* Dart
-* ML
-* Nim
-* Python
-* Mojo
-* Zig
 
 ## Code Conventions
 
