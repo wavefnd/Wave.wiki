@@ -1,41 +1,45 @@
-<h1>⚠️Warning⚠️</h1>
+# ⚠️Warning⚠️
 
-**You must fully understand everything to contribute to this project without inconvenience.**
+> **You must fully understand the project's requirements and guidelines to contribute effectively and avoid inconvenience.**
+
+---
 
 # How to Contribute to Wave
 
-Wave is an open-source project. Anyone can contribute to the project.
-However, if you want to contribute, there are a few things to keep in mind.
+Wave is an open-source project, and contributions from anyone are welcome. However, please follow these guidelines to ensure your contributions align with the project's goals and standards.
+
+---
 
 ## Programming Languages
 
-We use Rust as our main programming language.
-However, once Wave is developed to a level where bootstrapping is possible, we plan to change the main programming language to Wave.
+We use **Rust** as the primary programming language for developing Wave and its core tools.
 
-### Usable Programming Languages
+In certain cases, we may use other languages such as **C**, **Zig**, or **Python** when technically necessary or appropriate. However, **any language other than Rust must go through sufficient discussion and justification** before being accepted into the codebase.
 
-* **[Wave](https://www.wave-lang.dev/)**
-* **[Rust](https://www.rust-lang.org/)**
+Our long-term goal is to transition all major components—including the compiler, toolchain (Whale), and package manager (Vex)—to the **Wave** language itself once bootstrapping becomes feasible.
+
+### Supported Languages
+
+- **[Rust](https://www.rust-lang.org/)** – Main implementation language  
+- **[Wave](https://www.wave-lang.dev/)** – Planned for full migration after bootstrapping  
+- Other languages – Accepted case-by-case, with technical justification
+
+--- 
 
 ## Code Conventions
 
-We are setting guidelines for code writing.
-
-### K&R
-
-If you use a coding style other than K&R (such as BSD, GNU, etc.), your pull request may be rejected.
-Even if it passes, we may have to change it back to K&R, so please be aware.
+To maintain consistency across the project, we strictly follow the K&R style. Contributions using styles like BSD, GNU, or others may be rejected or require modifications to adhere to K&R.
 
 #### Examples
 
-* Correct example
+* Correct:
 ```rust
 fn main() {
     println!("Hello World!");
 }
 ```
 
-* Incorrect examples
+* Incorrect:
 ```rust
 fn main() 
 {
@@ -50,58 +54,67 @@ fn main()
     }
 ```
 
+---
+
 ## How to Contribute
 
-### Fork
+### Fork the Repository
 
-If you want to contribute to this project, we strongly recommend forking and working on it.
+Start by forking the project repository to your GitHub account. Make changes in your forked repository and submit a pull request when ready.
 
-### Understanding the Project Structure
+### Understand the Project Structure
 
-When contributing, it's important to first understand the project structure. Rust projects typically have the following structure:
+Before contributing, familiarize yourself with the standard Rust project structure:
 
 ```
-project_root/
-├── src/
-│   ├── main.rs
-│   ├── lib.rs
-│   └── [feature-specific modules]
-├── tests/
-├── examples/
-├── Cargo.toml
-└── README.md
+project_root/  
+├── src/  
+│   ├── main.rs  
+│   ├── lib.rs  
+│   └── [feature-specific modules]  
+├── tests/  
+├── examples/  
+├── Cargo.toml  
+└── README.md  
 ```
 
-When adding new features or modifying existing code, you should write your code in the appropriate location for that feature. For example:
+* New Features: Create a new module under `src/` or extend an existing one.
+* Bug Fixes: Locate the affected file and modify it directly.
+* Tests: Add test cases in the `tests/` directory or expand existing test files.
 
-- When adding a new feature, create a new module within the `src/` directory or add functionality to an existing module.
-- When fixing a bug, find the file containing the bug and modify it directly.
-- When adding tests, create a new test file in the `tests/` directory or add tests to an existing test file.
+#### Note:
+Do not create folders named after contributors. Track contributions using Git and list contributor information in the `CONTRIBUTORS` file, if necessary.
 
-Do not create folders with individual contributor names. Instead, track changes through Git and, if necessary, add contributor information to the CONTRIBUTORS file.
-
+---
 
 ### Build and Test
 
-Before submitting a pull request, please ensure you complete the following steps:
+Before submitting your changes:
 
-1. Build your code in your local environment.
-2. Run all existing project tests to ensure current functionality remains intact.
-3. Write and run tests for any new features you've added.
-4. Verify that your code adheres to the project's coding style guidelines.
+* **Build**: Ensure your code compiles without errors.
+* **Run Tests**: Verify that all existing tests pass successfully.
+* **Add Tests**: Write and run tests for any new functionality.
+* **Code Style**: Confirm adherence to the project's coding standards.
 
-Only submit your pull request after all tests pass and you've confirmed your code is working as expected. This is crucial for maintaining the stability and quality of the project.
+Only submit a pull request after all tests pass and your code is fully validated.
 
-### Pull Request
+---
 
-Pull requests for this project must be submitted to https://github.com/LunaStev/Wave.
-When submitting a pull request, please clearly describe the following:
+### Submit a Pull Request
 
-1. The purpose and functionality of your code
-2. The programming language used
-3. Libraries used (including any self-developed libraries)
-    - For self-developed libraries, please provide a detailed explanation of their functions.
-4. Frameworks used (including any self-developed frameworks)
-5. Technologies or methodologies applied
+Submit your pull request to the official repository. Please submit it to the `develop` branch.
+[GitHub Repository](https://github.com/LunaStev/Wave)
 
-By providing this information, you'll help project maintainers better understand and evaluate your contribution.
+**Include the Following Details:**
+
+* **Purpose and functionality** of your changes.
+* **Programming language** used.
+* **Libraries used** (including any self-developed libraries with detailed explanations).
+* **Frameworks used** (including any self-developed frameworks).
+* **Technologies or methodologies** applied in your contribution.
+
+Providing detailed information helps maintainers evaluate and integrate your contribution effectively.
+
+---
+
+By adhering to these guidelines, you help maintain the quality, stability, and consistency of the Wave project. Thank you for contributing!
